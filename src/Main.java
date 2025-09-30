@@ -57,7 +57,6 @@ public class Main {
             int days = currentDay - 1;
             System.out.println("На " + days + " дней хватит бюджета (через while).");
 
-
         for (; remainingMoney >= 100; currentDay++) {
             if (currentDay % 5 == 0) {
                 continue;}
@@ -68,7 +67,6 @@ public class Main {
 
         //Task 4
         System.out.println("Задача 4");
-
         int month = 0;
         int total = 0;
         int monthlyAddition = 15_000;
@@ -85,12 +83,9 @@ public class Main {
                 break;
             }
         }
-
             // task 5
         System.out.println("Задача 5");
-
         int charge = 20;
-
         int minute = 0;
         int overheats = 0;
         while (charge < 100 && overheats <= 3) {
@@ -109,6 +104,5 @@ public class Main {
             }
         }
         System.out.println("Время зарядки составило " + minute + " минут");
-
         }
 }
