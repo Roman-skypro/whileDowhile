@@ -90,6 +90,7 @@ public class Main {
         System.out.println("Задача 5");
 
         int charge = 20;
+
         int minute = 0;
         int overheats = 0;
         while (charge < 100 && overheats <= 3) {
